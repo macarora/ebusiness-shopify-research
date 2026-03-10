@@ -21,4 +21,4 @@ Mrigul Arora, Poppon Pattanabumrngpong, Samuil Stojcevski, Prasuna Subedi
 LaTeX · Overleaf
 
 ## Course
-COMP1010 — University of Newcastle, 2023
+COMP1010 - University of Newcastle, 2023
